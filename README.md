@@ -36,4 +36,7 @@ make synth
 ```
 The standard-library Python generator produces a test program and independent signatures; the testbench checks signature stores and expected terminal trap codes. CI also uploads the generated memory images and actual VCD. See [verification plan](docs/VERIFICATION.md) and [interview guide](docs/INTERVIEW.md).
 
+## Verified results
+[CI passed](https://github.com/hrushikeshgalagali/riscv-rv32i-core/actions/runs/51910235227): 222 signature comparisons, six separate trap programs, generic Yosys synthesis (7,832 cells, zero structural problems). [Executed logs summary](docs/RESULTS.md). Generated programs and VCD are downloadable as the CI artifact.
+
 Specification reference: [RISC-V RV32I base integer instruction set v2.1](https://docs.riscv.org/reference/isa/v20240411/unpriv/rv32.html). No formal compliance, timing closure, hardware execution, CPU benchmark or full architectural test-suite result is claimed.
