@@ -94,7 +94,7 @@ module rv32i_core(
             write_rd=1;
             if(funct7!=0 && !(funct7==7'h20 && (funct3==0||funct3==5)))fault=1;
             else case(funct3)
-              0:result=funct7==7'h20?a-b:a+b;1:result=a<<b[4:0];
+              0:result=funct7 == 7'h20 ? a-b : a+b;1:result=a<<b[4:0];
               2:result={31'b0,$signed(a)<$signed(b)};3:result={31'b0,a<b};
               4:result=a^b;
               5:begin if(funct7==7'h20)result=$signed(a)>>>b[4:0];else result=a>>b[4:0];end
